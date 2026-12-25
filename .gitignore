@@ -1,0 +1,15 @@
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+.data/
+*.sqlite
+*.sqlite-*
+*.log
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
